@@ -46,7 +46,9 @@ Please don't refer to me by "they" or "she" or "he" i go only by it I am not a p
 
 
 
-https://github.com/user-attachments/assets/c1380008-4dea-4e86-8bc8-113d5fa3a56a
+
+https://github.com/user-attachments/assets/a128f1d3-7506-4466-9002-e5501913d8b7
+
 
 
 
