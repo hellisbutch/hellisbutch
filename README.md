@@ -26,6 +26,7 @@ Please don't refer to me by "they" or "she" or "he" i go only by it I am not a p
 <details>
 <summary>Some art!</summary>
 
+<img width="5090" height="3090" alt="v1v1v1v1v1v1v1v1v1v1v1" src="https://github.com/user-attachments/assets/8aa11cd9-c6b5-4f54-9f16-59507746c20e" />
 <img width="1288" height="1267" alt="image" src="https://github.com/user-attachments/assets/df3ff1cd-2fc1-43a2-8580-ca0a9d90d704" />
 <img width="1267" height="1273" alt="image" src="https://github.com/user-attachments/assets/a71b42cb-ba1a-43cc-a1a6-63d672a8e3ba" />
 <img width="1271" height="1254" alt="image" src="https://github.com/user-attachments/assets/c8d953fb-8bfe-49cd-99bf-2ff8e9599dc4" />
