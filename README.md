@@ -21,6 +21,7 @@ I am The embodiment of hell herself
 
 Please don't refer to me by "they" or "she" or "he" i go only by it I am not a person.
 
+hmph its not like I like you FAGGOT
 
 
 <details>
