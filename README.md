@@ -17,6 +17,8 @@ $\color{#fc0303}{\textsf{ALEA IACTA EST. ENCORE!}}$
 <a href="https://kyuparin.straw.page">strawpage</a> |
 <a href="https://pronouns.cc/@gabrielultrakill">pronounspage</a>
 
+https://decomytree.net/t/tpwbqttn COLOR MY TREE!!
+
 I am The embodiment of hell herself 
 
 Please don't refer to me by "they" or "she" or "he" i go only by it I am not a person.
